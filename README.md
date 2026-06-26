@@ -1,29 +1,33 @@
-"What if your kitchen was your first pharmacy?"
-Heal-Hub started with a simple observation: we often overlook the healing power of what’s already in our homes. I built this application to turn ancient Ayurvedic principles into a modern, accessible tool that helps people manage minor health issues using simple kitchen ingredients, mindful movement, and comforting food.
+# Ayurvedic Wellness Personal Project
 
-💡 Why I Built This
-Most health apps feel clinical and cold. With Heal-Hub, I wanted to create a "human" experience—one that doesn't just give you data, but offers comfort. Whether it’s a cup of ginger tea for bloating or a specific yoga pose for lethargy, this app is about making wellness feel achievable and warm.
+A personal learning/experiment project exploring traditional Indian Ayurveda through recipes, yoga, daily routines, and lifestyle practices.
 
-🛠️ How It Works
-The app uses a custom logic engine built in Python to provide a three-pillar solution for every user:
+## Current Scope (MVP)
+- Delicious, easy Ayurvedic-inspired recipes
+- Yoga asanas for general wellness (especially mild body aches)
+- Basic dosha questionnaire
+- Daily and seasonal routine ideas
+- Summaries from classical texts (Charaka Samhita, etc.)
 
-Understand: It identifies your body’s natural tendencies (Vata, Pitta, or Kapha).
+**Important Disclaimer**  
+This is an **educational and personal wellness project only**.  
+It is **not medical advice**, does not diagnose or treat any condition, and is not a substitute for professional healthcare.  
+Always consult a qualified doctor or Ayurvedic practitioner for health concerns.
 
-Listen: It asks about your current symptoms—like acidity or insomnia—to understand your immediate needs.
+## Goals
+- Learn and organize traditional knowledge in a structured way
+- Create practical, tasty recipes and simple yoga flows
+- Experiment with personal wellness tools
 
-Heal: It generates a personalized report with:
+## Future Vision (Long-term ideas)
+[Briefly mention the bigger AI-powered platform idea if you want, but keep it aspirational and low-key]
 
-Kitchen Remedies: Using staples like fennel, cumin, and ghee.
+## Tech Stack (Planned)
+- ...
 
-Yoga Therapy: Movement designed to restore your specific balance.
+## Status
+Early stage / In progress
 
-Comforting Recipes: Nourishing meals that act as medicine.
+---
 
-💻 Tech Behind the Magic
-Python: The brain of the app, handling the logic mapping and data.
-
-Streamlit: Used to create a clean, responsive web interface that works beautifully on mobile.
-
-GitHub & Streamlit Cloud: For seamless version control and live deployment.
-
-Custom CSS: I used HTML/CSS injection to create a "card-based" UI that feels like a premium health report.
+**Note**: This project is for personal use and learning. All content is for general wellness and educational purposes.
