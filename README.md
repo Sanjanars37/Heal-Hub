@@ -1,33 +1,40 @@
-# Ayurvedic Wellness Personal Project
+# Heal Hub
 
-A personal learning/experiment project exploring traditional Indian Ayurveda through recipes, yoga, daily routines, and lifestyle practices.
-
-## Current Scope (MVP)
-- Delicious, easy Ayurvedic-inspired recipes
-- Yoga asanas for general wellness (especially mild body aches)
-- Basic dosha questionnaire
-- Daily and seasonal routine ideas
-- Summaries from classical texts (Charaka Samhita, etc.)
-
-**Important Disclaimer**  
-This is an **educational and personal wellness project only**.  
-It is **not medical advice**, does not diagnose or treat any condition, and is not a substitute for professional healthcare.  
-Always consult a qualified doctor or Ayurvedic practitioner for health concerns.
-
-## Goals
-- Learn and organize traditional knowledge in a structured way
-- Create practical, tasty recipes and simple yoga flows
-- Experiment with personal wellness tools
-
-## Future Vision (Long-term ideas)
-[Briefly mention the bigger AI-powered platform idea if you want, but keep it aspirational and low-key]
-
-## Tech Stack (Planned)
-- ...
-
-## Status
-Early stage / In progress
+> **Note:** This is v1 — a lightweight personal experiment exploring Ayurvedic wellness
+> content via a simple Python app. Rebuilt as [Heal Hub 2.0](https://github.com/Sanjanars37/Heal_Hub-2.0)
+> with a full-stack architecture after identifying the limits of this approach.
 
 ---
 
-**Note**: This project is for personal use and learning. All content is for general wellness and educational purposes.
+A personal learning project exploring traditional Indian Ayurveda through recipes, yoga, daily routines, and lifestyle practices.
+
+## What it does
+
+- Ayurvedic-inspired recipes (easy, everyday ingredients)
+- Yoga asanas for general wellness, especially mild body aches
+- Basic dosha questionnaire
+- Daily and seasonal routine suggestions
+- Summaries drawn from classical texts (Charaka Samhita, etc.)
+
+## Tech stack
+
+| Layer | Technology |
+|---|---|
+| App | Python |
+| Interface | Streamlit |
+| Logic | Rule-based keyword matching |
+
+## How to run locally
+
+```bash
+pip install -r requirments.txt
+streamlit run app.py
+```
+
+## Why I rebuilt it
+
+v1 taught me how to structure domain knowledge into a functional app, but the architecture had clear limits — no real backend, no database, no separation of concerns. That led directly to [Heal Hub 2.0](https://github.com/Sanjanars37/Heal_Hub-2.0), which rebuilds this with FastAPI, React, and PostgreSQL.
+
+## Disclaimer
+
+This is an educational and personal wellness project only. It is not medical advice, does not diagnose or treat any condition, and is not a substitute for professional healthcare. Always consult a qualified doctor or Ayurvedic practitioner for health concerns.
